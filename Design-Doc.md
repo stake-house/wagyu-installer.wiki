@@ -1,0 +1,1 @@
+Once we finished the trade study and have decided on the architecture to build, this is where we'd start fleshing out the details and describing the low-level implementation design. Obviously this is just going to be placeholder for now.
